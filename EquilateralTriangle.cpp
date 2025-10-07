@@ -1,0 +1,3 @@
+#include "EquilateralTriangle.h"
+#include "GeometricShapeException.h"
+EquilateralTriangle::EquilateralTriangle(int s1, int s2, int s3, int a1, int a2, int a3): IsoscelesTriangle(s1, s2, s3, a1, a2, a3, "Равносторонний треугольник"){if ((s1!=s2)||(s1!=s3)||(a1!=60)||(a2!=60)||(a3!=60)){throw GeometricShapeException("Ошибка создания фигуры. Причина: не является равносторонним треугольником");} print_information_created();}
